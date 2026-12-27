@@ -1,0 +1,435 @@
+[
+  {
+    "name": "Gravesite Plain",
+    "image": "/shadow/area0.webp",
+    "good": "Slash Fire",
+    "targets": [
+      {
+        "name": "Blackgaol Knight",
+        "image": "/shadow/boss0-0.webp",
+        "good": "Magic Lightning",
+        "bad": ""
+      },
+      {
+        "name": "Demi-Human Swordmaster Onze",
+        "image": "/shadow/boss0-1.webp",
+        "good": "Fire Slash Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Ghostflame Dragon",
+        "image": "/shadow/boss0-2.webp",
+        "good": "Holy Strike",
+        "bad": "Magic Bleed Frostbite"
+      },
+      {
+        "name": "Death Knight",
+        "image": "/shadow/boss0-3.webp",
+        "good": "Holy Pierce",
+        "bad": "Bleed Lightning"
+      },
+      {
+        "name": "Ancient Dragon-Man",
+        "image": "/shadow/boss0-4.webp",
+        "good": "Physical Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Chief Bloodfiend",
+        "image": "/shadow/boss0-5.webp",
+        "good": "Slash Frostbite Rot",
+        "bad": "Fire"
+      },
+      {
+        "name": "Furnace Golem",
+        "image": "/shadow/boss0-6.webp",
+        "good": "Strike Physical",
+        "bad": "Fire Bleed Rot Frostbite",
+        "enemy": true
+      }
+    ]
+  },
+  {
+    "name": "Belurat, Tower Settlement",
+    "image": "/shadow/area1.webp",
+    "good": "Pierce Fire",
+    "targets": [
+      {
+        "name": "Divine Beast Dancing Lion",
+        "image": "/shadow/boss1-0.webp",
+        "good": "Fire Pierce Bleed",
+        "bad": "Lightning Magic Holy"
+      },
+      {
+        "name": "Horned Warrior",
+        "image": "/shadow/boss1-1.webp",
+        "good": "Pierce Lightning",
+        "bad": "",
+        "enemy": true
+      }
+    ]
+  },
+  {
+    "name": "Castle Ensis",
+    "image": "/shadow/area2.webp",
+    "good": "Lightning Pierce",
+    "targets": [
+      {
+        "name": "Rellana, Twin Moon Knight",
+        "image": "/shadow/boss2-0.webp",
+        "good": "Lightning Pierce Rot",
+        "bad": "Magic Slash"
+      },
+      {
+        "name": "Moonrithyll, Carian Knight",
+        "image": "/shadow/boss2-1.webp",
+        "good": "Pierce Lightning",
+        "bad": "Magic",
+        "enemy": true
+      }
+    ]
+  },
+  {
+    "name": "Scadu Altus",
+    "image": "/shadow/area3.webp",
+    "good": "Pierce Lightning",
+    "targets": [
+      {
+        "name": "Ralva the Great Red Bear",
+        "image": "/shadow/boss3-0.webp",
+        "good": "Fire Slash Rot",
+        "bad": ""
+      },
+      {
+        "name": "Black Knight Edredd",
+        "image": "/shadow/boss3-1.webp",
+        "good": "Lightning Pierce",
+        "bad": "Holy"
+      },
+      {
+        "name": "Black Knight Garrew",
+        "image": "/shadow/boss3-2.webp",
+        "good": "Lightning Pierce",
+        "bad": "Holy"
+      },
+      {
+        "name": "Curseblade Labirith",
+        "image": "/shadow/boss3-3.webp",
+        "good": "Fire Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Ghostflame Dragon",
+        "image": "/shadow/boss3-4.webp",
+        "good": "Holy Strike",
+        "bad": "Magic Bleed Frostbite"
+      },
+      {
+        "name": "Dryleaf Dane",
+        "image": "/shadow/boss3-5.webp",
+        "good": "Slash Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Messmer Soldier",
+        "image": "/shadow/boss3-6.webp",
+        "good": "Lightning Pierce",
+        "bad": "",
+        "enemy": true
+      }
+    ]
+  },
+  {
+    "name": "Shadow Keep",
+    "image": "/shadow/area4.webp",
+    "good": "Slash Frostbite",
+    "targets": [
+      {
+        "name": "Messmer the Impaler",
+        "image": "/shadow/boss4-0.webp",
+        "good": "Slash Frostbite Bleed",
+        "bad": "Fire Holy"
+      },
+      {
+        "name": "Golden Hippopotamus",
+        "image": "/shadow/boss4-1.webp",
+        "good": "Fire Lightning Slash",
+        "bad": ""
+      },
+      {
+        "name": "Fire Knight",
+        "image": "/shadow/boss4-2.webp",
+        "good": "Pierce Lightning",
+        "bad": "Fire",
+        "enemy": true
+      },
+      {
+        "name": "Base Serpent Messmer",
+        "image": "/shadow/boss4-0.webp",
+        "good": "Slash Frostbite Bleed",
+        "bad": "Fire"
+      }
+    ]
+  },
+  {
+    "name": "Scaduview",
+    "image": "/shadow/area5.webp",
+    "good": "Holy Fire",
+    "targets": [
+      {
+        "name": "Commander Gaius",
+        "image": "/shadow/boss5-0.webp",
+        "good": "Holy Fire Lightning",
+        "bad": "Slash"
+      },
+      {
+        "name": "Scadutree Avatar",
+        "image": "/shadow/boss5-1.webp",
+        "good": "Fire Strike Frostbite",
+        "bad": "Holy Magic Bleed"
+      }
+    ]
+  },
+  {
+    "name": "Hinterland",
+    "image": "/shadow/area6.webp",
+    "good": "Pierce Lightning",
+    "targets": [
+      {
+        "name": "Tree Sentinel",
+        "image": "/shadow/boss6-0.webp",
+        "good": "Lightning Pierce",
+        "bad": "Holy"
+      },
+      {
+        "name": "Fallingstar Beast",
+        "image": "/shadow/boss6-1.webp",
+        "good": "Magic Fire",
+        "bad": "Bleed Frostbite"
+      }
+    ]
+  },
+  {
+    "name": "Finger Ruins of Miyr",
+    "image": "/shadow/area7.webp",
+    "good": "Slash Bleed",
+    "targets": [
+      {
+        "name": "Metyr, Mother of Fingers",
+        "image": "/shadow/boss7-0.webp",
+        "good": "Slash Bleed",
+        "bad": "Magic Fire Holy Lightning"
+      },
+      {
+        "name": "Count Ymir, Mother of Fingers",
+        "image": "/shadow/boss7-1.webp",
+        "good": "Slash Bleed",
+        "bad": "Magic"
+      },
+      {
+        "name": "Swordhand of Night Jolán",
+        "image": "/shadow/boss7-2.webp",
+        "good": "Pierce Bleed",
+        "bad": "",
+        "enemy": true
+      }
+    ]
+  },
+  {
+    "name": "Rauh Base",
+    "image": "/shadow/area8.webp",
+    "good": "Fire Slash",
+    "targets": [
+      {
+        "name": "Red Bear",
+        "image": "/shadow/boss8-0.webp",
+        "good": "Strike Pierce Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Rugalea the Great Red Bear",
+        "image": "/shadow/boss8-1.webp",
+        "good": "Fire Slash",
+        "bad": ""
+      },
+      {
+        "name": "Death Knight",
+        "image": "/shadow/boss8-2.webp",
+        "good": "Holy Pierce",
+        "bad": "Bleed Lightning"
+      }
+    ]
+  },
+  {
+    "name": "Ancient Ruins of Rauh",
+    "image": "/shadow/area9.webp",
+    "good": "Fire Pierce",
+    "targets": [
+      {
+        "name": "Romina, Saint of the Bud",
+        "image": "/shadow/boss9-0.webp",
+        "good": "Fire Frostbite Bleed",
+        "bad": "Rot Slash"
+      },
+      {
+        "name": "Divine Beast Dancing Lion",
+        "image": "/shadow/boss9-1.webp",
+        "good": "Fire Pierce Bleed",
+        "bad": "Lightning Magic Holy"
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Coast",
+    "image": "/shadow/area10.webp",
+    "good": "Fire Holy",
+    "targets": [
+      {
+        "name": "Ghostflame Dragon",
+        "image": "/shadow/boss10-0.webp",
+        "good": "Holy Strike",
+        "bad": "Magic Bleed Frostbite"
+      },
+      {
+        "name": "Dancer of Ranah",
+        "image": "/shadow/boss10-1.webp",
+        "good": "Strike Pierce Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Demi-Human Queen Marigga",
+        "image": "/shadow/boss10-2.webp",
+        "good": "Slash Fire",
+        "bad": "Magic"
+      }
+    ]
+  },
+  {
+    "name": "Stone Coffin Fissure",
+    "image": "/shadow/area11.webp",
+    "good": "Holy Strike",
+    "targets": [
+      {
+        "name": "Putrescent Knight",
+        "image": "/shadow/boss11-0.webp",
+        "good": "Holy Strike Fire",
+        "bad": "Slash Bleed Frostbite Pierce"
+      }
+    ]
+  },
+  {
+    "name": "Charo's Hidden Grave",
+    "image": "/shadow/area12.webp",
+    "good": "Holy Strike",
+    "targets": [
+      {
+        "name": "Death Rite Bird",
+        "image": "/shadow/boss12-0.webp",
+        "good": "Holy Strike",
+        "bad": "Bleed Frostbite Rot"
+      },
+      {
+        "name": "Lamenter",
+        "image": "/shadow/boss12-1.webp",
+        "good": "Physical Bleed",
+        "bad": ""
+      }
+    ]
+  },
+  {
+    "name": "Jagged Peak",
+    "image": "/shadow/area13.webp",
+    "good": "Pierce Bleed",
+    "targets": [
+      {
+        "name": "Bayle the Dread",
+        "image": "/shadow/boss13-0.webp",
+        "good": "Pierce",
+        "bad": "Fire Lightning Magic Holy"
+      },
+      {
+        "name": "Ancient Dragon Senessax",
+        "image": "/shadow/boss13-1.webp",
+        "good": "Pierce",
+        "bad": "Lightning Fire Magic Holy"
+      },
+      {
+        "name": "Jagged Peak Drake",
+        "image": "/shadow/boss13-2.webp",
+        "good": "Pierce Bleed",
+        "bad": "Lightning"
+      }
+    ]
+  },
+  {
+    "name": "Abyssal Woods",
+    "image": "/shadow/area14.webp",
+    "good": "Slash Frostbite",
+    "targets": [
+      {
+        "name": "Midra, Lord of Frenzied Flame",
+        "image": "/shadow/boss14-0.webp",
+        "good": "Slash Bleed Frostbite",
+        "bad": "Fire"
+      },
+      {
+        "name": "Aging Untouchable",
+        "image": "/shadow/boss14-1.webp",
+        "good": "Physical",
+        "bad": "",
+        "enemy": true
+      }
+    ]
+  },
+  {
+    "name": "Recluses' River",
+    "image": "/shadow/area15.webp",
+    "good": "Fire Slash",
+    "targets": [
+      {
+        "name": "Rakshasa",
+        "image": "/shadow/boss15-0.webp",
+        "good": "Lightning Bleed",
+        "bad": ""
+      },
+      {
+        "name": "Jori, Elder Inquisitor",
+        "image": "/shadow/boss15-1.webp",
+        "good": "Fire Slash Bleed",
+        "bad": ""
+      }
+    ]
+  },
+  {
+    "name": "Enir-Ilim",
+    "image": "/shadow/area16.webp",
+    "good": "Pierce Rot",
+    "targets": [
+      {
+        "name": "Promised Consort Radahn",
+        "image": "/shadow/boss16-0.webp",
+        "good": "Pierce Rot Holy",
+        "bad": "Magic Fire Lightning Slash Strike"
+      },
+      {
+        "name": "Needle Knight Leda",
+        "image": "/shadow/boss16-1.webp",
+        "good": "Pierce Bleed",
+        "bad": "Holy"
+      },
+      {
+        "name": "Divine Beast Warrior",
+        "image": "/shadow/boss16-2.webp",
+        "good": "Pierce Fire",
+        "bad": "",
+        "enemy": true
+      },
+      {
+        "name": "Radahn, Consort of Miquella",
+        "image": "/shadow/boss16-0.webp",
+        "good": "Pierce Rot",
+        "bad": "Magic Fire Lightning Holy Slash Strike"
+      }
+    ]
+  }
+]

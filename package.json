@@ -1,0 +1,38 @@
+{
+  "name": "eldenring-buildplanner",
+  "version": "1.0.0",
+  "description": "An interactive character build planner and stat calculator for Elden Ring. Plan your attribute allocation, optimize weapon scaling, and test equipment loadouts before committing Larval Tears in-game.",
+  "scripts": {
+    "test": "node --test tests.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:browser": "node browser-test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YashKumar-404/EldenRing-BuildPlanner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/YashKumar-404/EldenRing-BuildPlanner/issues"
+  },
+  "homepage": "https://github.com/YashKumar-404/EldenRing-BuildPlanner#readme",
+  "dependencies": {
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}
